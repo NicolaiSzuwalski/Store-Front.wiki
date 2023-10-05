@@ -6,5 +6,12 @@ Funktionen skal kunne loope igennem det givne array og producere en button udfra
 
 
 ### # BuildProductDisplay()
+Denne funktion skal modtage 2 ting for at fungere. Den skal modtage et dataobjekt(et produkt med beskrivende elementer). Derudover skal den modtage et HTML tag ID som den kan fylde view code i. View code skal være lavet med template strings, på en sådan måde, at den kan modtage ethvert produkt og spytte alle under elementer af dette ud. Et af disse elementer i produkterne er et IMG tag, denne skal have en Onclick funktion, som er hoisted til window level. 
+
+### # ProductCallback()
+
+### # CategoryCallback()
+
+### # BuildProduct()
 
 
