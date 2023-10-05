@@ -10,8 +10,9 @@ Denne funktion skal modtage 2 ting for at fungere. Den skal modtage et dataobjek
 
 ### # ProductCallback()
 
+
 ### # CategoryCallback()
 
 ### # BuildProduct()
-
+Skal modtage et dataobjekt og et html Tag ID, den skal derefter 
 
