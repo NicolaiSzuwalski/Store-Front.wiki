@@ -1,4 +1,4 @@
-# Funktions beskrivelse# # Funktions beskrivelse
+# Funktions beskrivelse# 
 
 ### # BuildCategoryNav()
 Denne funktion skal modtage 2 ting for at fungere, den skal bruge alle kategorier i array form og et html tag ID, som den kan fylde view code i. 
